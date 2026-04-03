@@ -4,6 +4,7 @@
 Este projeto consiste no desenvolvimento de um **dashboard de vendas em Excel**, utilizando dados simulados da marca **Subaru**, com o objetivo de aplicar conceitos de **análise de dados**, **tratamento de informações** e **visualização interativa**, conforme proposto no bootcamp da **Dio**.
 
 O dashboard permite analisar o desempenho de vendas ao longo de 2024, destacando modelos, categorias, versões, estados compradores, concessionárias e vendedores.
+<img width="1870" height="756" alt="image" src="https://github.com/user-attachments/assets/587de0d9-52bf-4358-8c2b-47259d9b85bf" />
 
 ---
 
